@@ -1,0 +1,24 @@
+Database Health Monitoring :
+
+Use case: Python automatically monitors database performance and sends alerts.
+Example:
+i) Monitor
+    slow queries
+    CPU usage
+    connection count
+If threshold exceeded → send email / Slack alert.
+ii) Tools used
+    Python
+    Cloud monitoring APIs
+    Amazon Web Services CloudWatch
+    Google Cloud Monitoring
+
+Example:
+Python:
+
+import psutil
+ 
+cpu = psutil.cpu_percent()
+ 
+if cpu > 80:
+    print("High database CPU usage alert!")
